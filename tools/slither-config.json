@@ -1,0 +1,17 @@
+{
+  "detect": {
+    "reentrancy-eth": true,
+    "tx-origin": true,
+    "timestamp": true,
+    "unchecked-transfer": true
+  },
+  "exclude": {
+    "naming-convention": true
+  },
+  "solc-remaps": [],
+  "filter-paths": [
+    "node_modules/"
+  ]
+}
+
+

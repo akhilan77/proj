@@ -1,0 +1,12 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+.coverage_artifacts/
+.env
+.DS_Store
+coverage.json
+typechain/
+dist/
+
+

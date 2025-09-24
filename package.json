@@ -1,0 +1,35 @@
+{
+  "name": "fsm-contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Finite State Machine (FSM) based smart contract system on Ethereum using Hardhat",
+  "license": "MIT",
+  "scripts": {
+    "clean": "rimraf artifacts cache coverage",
+    "build": "hardhat compile",
+    "lint": "solhint 'contracts/**/*.sol'",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "gas": "hardhat test --grep 'gas' || true",
+    "deploy:local": "hardhat run scripts/deploy_local.js",
+    "deploy:sepolia": "hardhat run scripts/deploy_testnet.js --network sepolia",
+    "deploy:upgradeable:local": "hardhat run scripts/deploy_upgradeable.js",
+    "deploy:upgradeable:sepolia": "hardhat run scripts/deploy_upgradeable.js --network sepolia",
+    "watcher": "node tools/watcher.js",
+    "demo": "hardhat run scripts/demo_workflow.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "@openzeppelin/contracts-upgradeable": "^5.0.2",
+    "@openzeppelin/hardhat-upgrades": "^3.6.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.5",
+    "hardhat-gas-reporter": "^1.0.10",
+    "rimraf": "^5.0.5",
+    "solhint": "^4.5.4",
+    "solidity-coverage": "^0.8.12"
+  }
+}
+
+

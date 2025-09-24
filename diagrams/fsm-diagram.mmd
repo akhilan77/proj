@@ -1,0 +1,13 @@
+flowchart LR
+  I[Init] --> P[Pending]
+  P --> A[Active]
+  P --> Cx[Cancelled]
+  A --> Pa[Paused]
+  Pa --> A
+  A --> Co[Completed]
+  I --> Cx
+  A --> Cx
+  Pa --> Cx
+  Co --> Cx
+
+
